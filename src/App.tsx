@@ -27,13 +27,15 @@ export default function App() {
                 </div>
                 <div className="absolute -top-10 -right-10 w-40 h-40 bg-clinic-cyan/20 rounded-full blur-3xl" />
               </div>
-              <div className="space-y-8">
-                <h2 className="text-clinic-cyan font-bold tracking-widest uppercase text-sm mb-4">Why Choose RX Smiles?</h2>
-                <h3 className="text-4xl md:text-5xl font-display font-bold leading-tight">We Take Your Smile Seriously — 24 Hours a Day.</h3>
-                <p className="text-white/80 text-lg leading-relaxed">
-                  Rx Smiles Dental Center is dedicated to providing high-quality dental care with a focus on patient convenience. Our unique overnight service ensures that you never have to wait until morning for urgent dental needs.
-                </p>
-                <div className="grid sm:grid-cols-2 gap-6">
+              <div className="space-y-12">
+                <div className="space-y-6">
+                  <h2 className="text-clinic-cyan font-bold tracking-widest uppercase text-sm mb-4">Why Choose RX Smiles?</h2>
+                  <h3 className="text-4xl md:text-5xl font-display font-bold leading-tight">We Take Your Smile Seriously — 24 Hours a Day.</h3>
+                  <p className="text-white/80 text-lg leading-relaxed">
+                    Rx Smiles Dental Center is dedicated to providing high-quality dental care with a focus on patient convenience. Our unique overnight service ensures that you never have to wait until morning for urgent dental needs.
+                  </p>
+                </div>
+                <div className="grid sm:grid-cols-2 gap-6 pb-4">
                   {[
                     "Licensed & Certified Doctors",
                     "Advanced Digital X-Rays",

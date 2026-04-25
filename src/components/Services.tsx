@@ -44,7 +44,7 @@ export default function Services() {
   return (
     <section id="services" className="py-24 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center max-w-3xl mx-auto mb-16">
+        <div className="text-center max-w-3xl mx-auto mb-24">
           <h2 className="text-clinic-cyan font-bold tracking-widest uppercase text-sm mb-4">Our Expertise</h2>
           <h3 className="text-4xl md:text-5xl font-display font-bold text-slate-900 mb-6 italic">Comprehensive Care for Every Smile</h3>
           <p className="text-slate-600 text-lg leading-relaxed">From preventative care to complex restorative procedures, our team of licensed experts is here to provide high-quality treatment in a comfortable environment.</p>

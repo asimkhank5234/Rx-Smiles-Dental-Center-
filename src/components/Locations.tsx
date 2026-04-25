@@ -27,7 +27,7 @@ export default function Locations() {
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           <div>
             <h2 className="text-clinic-cyan font-bold tracking-widest uppercase text-sm mb-4">Visit Us</h2>
-            <h3 className="text-4xl md:text-5xl font-display font-bold text-slate-900 mb-8">Two Locations, <br />One High Standard.</h3>
+            <h3 className="text-4xl md:text-5xl font-display font-bold text-slate-900 mb-16">Two Locations, <br />One High Standard.</h3>
             
             <div className="space-y-6">
               {locations.map((loc, idx) => (
