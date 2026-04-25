@@ -79,7 +79,7 @@ export default function Locations() {
               referrerPolicy="no-referrer"
             />
             <div className="absolute inset-0 bg-clinic-blue/20 flex items-center justify-center">
-              <button className="bg-white text-clinic-blue font-bold px-8 py-4 rounded-full shadow-2xl flex items-center gap-2 hover:bg-clinic-blue hover:text-white transition-all">
+              <button className="bg-white text-clinic-blue font-bold px-8 py-4 rounded-full shadow-2xl flex items-center gap-2 hover:bg-clinic-blue hover:text-white hover:scale-105 active:scale-95 transition-all">
                 <MapPin /> Get Directions
               </button>
             </div>

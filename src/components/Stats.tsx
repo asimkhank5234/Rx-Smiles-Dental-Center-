@@ -6,29 +6,29 @@ const stats = [
     label: "Satisfied Patients",
     value: "15k+",
     icon: Users,
-    color: "text-blue-600",
-    bg: "bg-blue-50"
+    color: "text-clinic-blue",
+    bg: "bg-clinic-blue/5"
   },
   {
     label: "Years Excellence",
     value: "10+",
     icon: Award,
-    color: "text-cyan-600",
-    bg: "bg-cyan-50"
+    color: "text-clinic-cyan",
+    bg: "bg-clinic-cyan/10"
   },
   {
     label: "Successful Procedures",
     value: "25k+",
     icon: Heart,
-    color: "text-red-600",
-    bg: "bg-red-50"
+    color: "text-clinic-blue",
+    bg: "bg-clinic-blue/5"
   },
   {
     label: "Positive Reviews",
     value: "99%",
     icon: ThumbsUp,
-    color: "text-indigo-600",
-    bg: "bg-indigo-50"
+    color: "text-clinic-cyan",
+    bg: "bg-clinic-cyan/10"
   }
 ];
 
@@ -49,7 +49,7 @@ export default function Stats() {
               <div className={`w-12 h-12 ${stat.bg} ${stat.color} rounded-2xl flex items-center justify-center mb-4 group-hover:rotate-6 transition-transform`}>
                 <stat.icon size={24} />
               </div>
-              <span className="text-3xl md:text-4xl font-display font-bold text-slate-900 mb-1">
+              <span className={`text-3xl md:text-4xl font-display font-bold mb-1 ${stat.color}`}>
                 {stat.value}
               </span>
               <span className="text-sm font-semibold text-slate-500 uppercase tracking-wider">
