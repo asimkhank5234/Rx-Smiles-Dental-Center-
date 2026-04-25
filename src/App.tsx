@@ -1,5 +1,6 @@
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
+import Stats from './components/Stats';
 import Services from './components/Services';
 import Locations from './components/Locations';
 import Footer from './components/Footer';
@@ -10,6 +11,7 @@ export default function App() {
       <Navbar />
       <main>
         <Hero />
+        <Stats />
         <Services />
         <section id="about" className="py-24 bg-clinic-blue text-white overflow-hidden relative">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
